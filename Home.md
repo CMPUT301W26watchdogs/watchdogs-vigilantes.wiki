@@ -20,3 +20,5 @@
 ## Project Part 4 Deliverables
 
 ## Project Part 5 Deliverables
+
+## Meeting Minutes
