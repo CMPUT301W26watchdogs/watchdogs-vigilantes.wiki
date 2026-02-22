@@ -1,0 +1,3 @@
+-Deliverables:   Product backlog- User Stories - GitHub CLI - bash/py script scrapped out html - extract user stories.  UI markups- Documentation , use Sigma  CRC Cards - To be implemented - Markdown tables   -Read project part 2 expectations that TA posted on Ta-communications channel  -Storyboard - Copy/Paste of UI markups - showing flow of the app
+
+N/B - For interconnected tasks/similar task, work in pairs   Suryansh- UI Markup  Ved- CRC Cards  Thomas & Chris - Product Backlog   Try to do it byFeb 20  
