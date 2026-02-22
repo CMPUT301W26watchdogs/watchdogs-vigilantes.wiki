@@ -15,7 +15,7 @@
 
 ## Project Part 2 Deliverables
 
-CRC Cards (By Ved)
+> *Ved: CRC Cards*
 https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Part-2:-CRC-Cards
 
 ## Project Part 3 Deliverables
