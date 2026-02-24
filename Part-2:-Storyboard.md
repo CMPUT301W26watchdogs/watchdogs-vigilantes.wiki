@@ -1,3 +1,10 @@
+User Interface Mockups
+
+Story Board Screen Descriptions
+<img width="1080" height="1920" alt="Storyboard" src="https://github.com/user-attachments/assets/7de4d9d5-57b9-4c99-bb62-c2e5fecab159" />
+
+
+
 Storyboard 1 – Entrant Core Journey
 <img width="536" height="1151" alt="Entrant-Core-Journey drawio" src="https://github.com/user-attachments/assets/0dea3e0c-afdb-474f-ba3e-721afd959c18" />
 
