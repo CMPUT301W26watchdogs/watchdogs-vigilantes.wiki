@@ -17,6 +17,8 @@
 
 > *Ved: CRC Cards*
 https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Part-2:-CRC-Cards
+> *Suryansh: UI Interface Mockup*
+https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Part-2:-Storyboard
 
 ## Project Part 3 Deliverables
 
