@@ -10,7 +10,7 @@
 - Ved Vyas – vedvikas-rgb  
 - Suryansh Ankur – suryansh55  
 - Thomas Gibson – IamPatch01  
-- Yang – yhu27
+- Yang Hu– yhu27
 
 
 ## Project Part 2 Deliverables
