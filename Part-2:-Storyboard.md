@@ -1,7 +1,7 @@
 User Interface Mockups
 
 Story Board Screen Descriptions
-<img width="1080" height="1920" alt="Storyboard" src="https://github.com/user-attachments/assets/7de4d9d5-57b9-4c99-bb62-c2e5fecab159" />
+<img width="2160" height="3840" alt="sb" src="https://github.com/user-attachments/assets/53e6b786-b30f-4d49-be21-c738c4a8459c" />
 
 
 
