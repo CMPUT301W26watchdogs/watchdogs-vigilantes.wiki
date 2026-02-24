@@ -19,6 +19,10 @@
 https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Part-2:-CRC-Cards
 > *Suryansh: UI Interface Mockup*
 https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Part-2:-Storyboard
+> *Chris and Thomas: Product Backlog*
+https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Part-2:-Product-Backlog
+> *Yang: Storyboard*
+https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Part-2:-Storyboard
 
 ## Project Part 3 Deliverables
 
