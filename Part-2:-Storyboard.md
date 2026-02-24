@@ -1,9 +1,7 @@
 User Interface Mockups
 
 Story Board Screen Descriptions
-
 <img width="536" height="1151" alt="Storyboard" src="https://github.com/user-attachments/assets/9ff11724-774d-48dc-b04f-adf5b599e507" />
-
 
 
 Storyboard 1 – Entrant Core Journey
