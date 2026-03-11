@@ -5,7 +5,10 @@ Below are the storyboard journeys for Entrants, Organizers, and Admins.
 ---
 
 ### General Overview
-> **Story Board Screen Descriptions** > <img alt="Storyboard" src="<img alt="Storyboard" src="doc/Project301_facelift.jpg" />" />
+
+> **Story Board Screen Descriptions**
+
+![Storyboard](doc/Project301_facelift.jpg)
 
 ---
 
