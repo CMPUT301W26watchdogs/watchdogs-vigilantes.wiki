@@ -18,6 +18,6 @@
 ## Project Part 3 Deliverables
 ## Project Part 4 Deliverables
 ## Project Part 5 Deliverables
-## Meeting Minutes
-* https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Meeting-1-Minutes
-* https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Meeting-2-Minutes
+
+
+## [Meeting Minutes](https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Meeting-Minutes)
