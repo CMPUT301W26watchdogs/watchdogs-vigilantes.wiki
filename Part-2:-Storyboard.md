@@ -5,10 +5,8 @@ Below are the storyboard journeys for Entrants, Organizers, and Admins.
 ---
 
 ### General Overview
+> **Story Board Screen Descriptions** > <img alt="Storyboard" src="https://github.com/user-attachments/assets/a651c895-faa3-48a6-b9f2-0d70716f16da" />
 
-> **Story Board Screen Descriptions**
-
-![Storyboard](doc/Project301_facelift.jpg)
 
 ---
 
