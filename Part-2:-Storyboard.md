@@ -7,6 +7,18 @@ Below are the storyboard journeys for Entrants, Organizers, and Admins.
 ### General Overview
 > **Story Board Screen Descriptions** > <img alt="Storyboard" src="https://github.com/user-attachments/assets/a651c895-faa3-48a6-b9f2-0d70716f16da" />
 
+## UI Screen Descriptions
+
+* **HOME PAGE:** The main landing screen where users can scan a QR code to quickly join an event, or use the quick access buttons to browse events and check alerts.
+* **EVENTS LIST PAGE:** Displays a list of all upcoming events, with toggle buttons at the top so users can filter by categories like Sports, Arts, or Music.
+* **EVENT DETAIL PAGE:** Shows the full details for a single event, including the time, location, and total capacity, plus a button at the bottom to join the waitlist.
+* **ENTRANT PROFILE PAGE:** The regular user's profile view, showing their overall event stats and a history list of the events they've joined along with their current status.
+* **NOTIFICATIONS PAGE:** An inbox where users can check if they were selected for an event and click to either accept or decline their spot.
+* **PROFILE ORGANIZER PAGE:** The dashboard for event organizers, showing the events they are currently hosting, quick attendance stats, and a button to create a new event.
+* **ADD EVENT PAGE:** A scrollable form where organizers can fill in all the details to host a new event, like the title, description, dates, and max capacity.
+* **ADMIN PAGE:** A master control panel for admins to monitor and manage all the events, user accounts, and system data across the app.
+* **REGISTER PAGE:** The sign-up screen where new users enter their basic info and choose whether they are creating an Entrant, Organizer, or Admin account.
+
 
 ---
 
