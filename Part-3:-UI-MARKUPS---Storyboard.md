@@ -1,5 +1,7 @@
 ## User Interface Mockups
 
+> **Story Board Screen Descriptions** > <img alt="Storyboard" src="https://github.com/user-attachments/assets/a651c895-faa3-48a6-b9f2-0d70716f16da" />
+
 # Storyboards – User Interaction Flows
 
 The following storyboards illustrate the major interaction flows for the three primary user roles in the system: **Entrants, Organizers, and Admins**. Each storyboard represents the sequence of screens and actions a user performs while interacting with the application.
