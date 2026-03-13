@@ -16,6 +16,11 @@
 
 > *Yang: Storyboard* https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Part-2:-Storyboard
 ## Project Part 3 Deliverables
+> *UI MARKUPS - Storyboard:* https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Part-3:-UI-MARKUPS---Storyboard
+
+> *UML Class Diagram:* https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/PART-3:-UML-CLASS-DIAGRAM
+
+> *Sprint Planning Doc:* https://github.com/user-attachments/files/25981833/Sprint.Planning.Doc.pdf
 ## Project Part 4 Deliverables
 ## Project Part 5 Deliverables
 
