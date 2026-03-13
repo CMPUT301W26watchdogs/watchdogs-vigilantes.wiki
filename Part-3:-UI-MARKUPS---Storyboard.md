@@ -1,6 +1,6 @@
 ## User Interface Mockups
 
-> **Story Board Screen Descriptions** > <img alt="Storyboard" src="https://github.com/user-attachments/assets/a651c895-faa3-48a6-b9f2-0d70716f16da" />
+>  > <img alt="Storyboard" src="https://github.com/user-attachments/assets/a651c895-faa3-48a6-b9f2-0d70716f16da" />
 
 
 
@@ -19,7 +19,7 @@
 * **REGISTER PAGE:** The sign-up screen where new users enter their basic info and choose whether they are creating an Entrant, Organizer, or Admin account.
 
 ---
-
+**Story Board**
 
 # Storyboards – User Interaction Flows
 
