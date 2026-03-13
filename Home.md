@@ -21,6 +21,8 @@
 > *UML Class Diagram:* https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/PART-3:-UML-CLASS-DIAGRAM
 
 > *Sprint Planning Doc:* https://github.com/user-attachments/files/25981833/Sprint.Planning.Doc.pdf
+
+> *JavaDocs:* https://cmput301w26watchdogs.github.io/watchdogs-vigilantes/doc/javadocs/
 ## Project Part 4 Deliverables
 ## Project Part 5 Deliverables
 
