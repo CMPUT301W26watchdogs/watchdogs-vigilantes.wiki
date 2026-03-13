@@ -19,7 +19,6 @@
 * **REGISTER PAGE:** The sign-up screen where new users enter their basic info and choose whether they are creating an Entrant, Organizer, or Admin account.
 
 ---
-**Story Board**
 
 # Storyboards – User Interaction Flows
 
