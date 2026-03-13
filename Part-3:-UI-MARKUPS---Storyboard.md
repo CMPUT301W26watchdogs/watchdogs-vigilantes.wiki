@@ -1,11 +1,10 @@
 ## User Interface Mockups
 
-Below are the storyboard journeys for Entrants, Organizers, and Admins.
+# Storyboards – User Interaction Flows
+
+The following storyboards illustrate the major interaction flows for the three primary user roles in the system: **Entrants, Organizers, and Admins**. Each storyboard represents the sequence of screens and actions a user performs while interacting with the application.
 
 ---
-
-### General Overview
-> **Story Board Screen Descriptions** > <img alt="Storyboard" src="https://github.com/user-attachments/assets/a651c895-faa3-48a6-b9f2-0d70716f16da" />
 
 ## UI Screen Descriptions
 
@@ -19,25 +18,26 @@ Below are the storyboard journeys for Entrants, Organizers, and Admins.
 * **ADMIN PAGE:** A master control panel for admins to monitor and manage all the events, user accounts, and system data across the app.
 * **REGISTER PAGE:** The sign-up screen where new users enter their basic info and choose whether they are creating an Entrant, Organizer, or Admin account.
 
-
 ---
 
-### Entrant Journeys
+# Entrant Journeys
 
 | Storyboard 1 – Core Journey | Storyboard 2 – Profile & QR |
 | :---: | :---: |
-| <img alt="Entrant-Core-Journey" src="https://github.com/user-attachments/assets/0dea3e0c-afdb-474f-ba3e-721afd959c18" /> | <img alt="Entrant Profile QR" src="https://github.com/user-attachments/assets/e404da2a-20bf-4b9d-9f43-579e60e7e755" /> |
+| ![Storyboard 1](https://github.com/user-attachments/assets/826af210-e98a-453d-9cb4-d44e689b034a) | ![Storyboard 2](https://github.com/user-attachments/assets/d448a0c2-37ad-4e17-8d01-90b4b709d9c6) |
 
 ---
 
-### Organizer Journeys
+# Organizer Journeys
 
 | Storyboard 3 – Event Creation | Storyboard 4 – Waiting List & Lottery | Storyboard 5 – Notification & Map |
 | :---: | :---: | :---: |
-| <img alt="Organizer-Event-Creation" src="https://github.com/user-attachments/assets/7624113a-32df-4696-a671-33a803e924e6" /> | <img alt="Organizer-Waiting-List Lottery" src="https://github.com/user-attachments/assets/d00707d4-2706-446a-94c2-440bcff14226" /> | <img alt="Organizer-Notification Map" src="https://github.com/user-attachments/assets/63b1baff-3e7f-4a63-ac7d-e917ac64e1aa" /> |
+| ![Storyboard 3](https://github.com/user-attachments/assets/39f8d14b-b8ed-451f-95b5-d67d99f031f0) | ![Storyboard 4](https://github.com/user-attachments/assets/7971d933-45fa-40ed-8033-5b2daeb28b07) | ![Storyboard 5](https://github.com/user-attachments/assets/ba07d413-0fb1-409c-b37a-e3abae326397) |
 
 ---
 
-### Admin Journeys
+# Admin Journeys
 
-> **Storyboard 6 – Admin Moderation** > <img alt="Admin-Moderation" src="https://github.com/user-attachments/assets/1f2c88da-0afa-48ab-afcf-2302be967371" />
+| Storyboard 6 – Admin Moderation |
+| :---: |
+| ![Storyboard 6](https://github.com/user-attachments/assets/08720ba9-df2a-4e36-b6c2-3912788c14d6) |
