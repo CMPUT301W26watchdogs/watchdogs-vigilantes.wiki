@@ -1,10 +1,10 @@
-# Meeting Minutes: Project Part 2
-
+# Meeting Minutes:
 ## Table of Contents
 1. [Meeting 1: Infrastructure and Requirements](#meeting-1)
 2. [Meeting 2: Deliverables and Task Delegation](#meeting-2)
 3. [Meeting 3: Progress Assessment](#meeting-3)
 4. [Meeting 4: Progress Update](#meeting-4)
+5. [Meeting 5: UI Refinements and Demo Preparation](#meeting-5)
 
 ---
 
@@ -71,3 +71,22 @@
 * **Current Standing:** Speed of progress has improved.
 * **Backlog:** A decent volume of user stories has been covered.
 * **UI Focus:** Significant work is still required regarding the UI aspect of the project.
+
+---
+
+<a name="meeting-5"></a>
+## Meeting 5: UI Refinements and Demo Preparation
+
+### UI and Functionality Updates
+* **Input Validation:** Ensure input boxes are validated to have proper padding/margins from the screen edges.
+* **Signup UI:** Develop the user interface for event signups.
+* **Event Deletion:** Add a UI refresh mechanism upon deleting an event to immediately reflect the change.
+* **Database Logic (Cascading Delete):** Ensure that if an organizer is deleted, all of their associated events are also deleted so they do not show up as orphaned data.
+* **Image Uploads:** Implement image URL upload functionality.
+
+### Demo Preparation (Part 4)
+* **Hardware Setup:** Ensure multiple devices are ready and available for the Part 4 demo to guarantee it runs smoothly.
+
+### Action Items
+* **Team:** Check and review the updated user stories.
+* **Ved:** Add the new modified user stories to the project tracker.
