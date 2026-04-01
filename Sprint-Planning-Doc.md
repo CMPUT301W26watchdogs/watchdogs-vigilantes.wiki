@@ -72,6 +72,14 @@
 * #2 [US 01.01.02] As an entrant, I want to leave the waiting list for a specific event
 * #1 [US 01.01.01] As an entrant, I want to join the waiting list for a specific event (Shared with Ved)
 
+### Sprint 4
+* [US 01.08.01] As an entrant, I want to post a comment on an event
+* [US 01.08.02] As an entrant, I want to view comments on an event
+* [US 02.01.01] As an organizer I want to create a new public event and generate a unique promotional QR code that links to the event description and event poster in the app
+* [US 02.08.02] As an organizer, I want to comment on my events
+* [US 02.01.02] As an organizer, I want to create a private event that is not visible on the event listing and does not generate a promotional QR code
+* [US 03.09.01] As an administrator, I should also be able to be an organizer and/or an entrant with my admin profile
+
 ---
 
 ## Chris (oldnews1)
@@ -85,6 +93,10 @@
 ### Sprint 3
 * #10 [US 01.04.02] As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery)
 * #9 [US 01.04.01] As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery)
+
+### Sprint 4
+* [US 01.04.01] As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery)
+* [US 01.04.02] As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery)
 
 ---
 
