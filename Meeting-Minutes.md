@@ -1,10 +1,12 @@
-# Meeting Minutes:
+# Meeting Minutes: Project Part 2
+
 ## Table of Contents
 1. [Meeting 1: Infrastructure and Requirements](#meeting-1)
 2. [Meeting 2: Deliverables and Task Delegation](#meeting-2)
 3. [Meeting 3: Progress Assessment](#meeting-3)
 4. [Meeting 4: Progress Update](#meeting-4)
 5. [Meeting 5: UI Refinements and Demo Preparation](#meeting-5)
+6. [Meeting 6: User Story Reassignment and Production Goals](#meeting-6)
 
 ---
 
@@ -90,3 +92,19 @@
 ### Action Items
 * **Team:** Check and review the updated user stories.
 * **Ved:** Add the new modified user stories to the project tracker.
+
+---
+
+<a name="meeting-6"></a>
+## Meeting 6: User Story Reassignment and Production Goals
+
+### Team Updates
+* **Roster Change:** Yang has left the group. The user stories previously assigned to him need to be immediately reassigned and taken over by remaining team members.
+
+### Project Priorities and Goals
+* **User Story Merging:** Merging completed user stories is now the top priority for the development team.
+* **Production Build:** The overarching goal is to finish all remaining user stories and deliver a working production build by the end of this week.
+
+### Action Items
+* **Team:** Reassign and take ownership of Yang's pending user stories.
+* **Team:** Merge Ved's "wildcards" into the main codebase ASAP.
