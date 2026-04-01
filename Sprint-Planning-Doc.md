@@ -27,6 +27,24 @@
 * #15 [US 01.05.04] As an entrant, I want to know how many total entrants are on the waiting list for an event
 * #1 [US 01.01.01] As an entrant, I want to join the waiting list for a specific event (Shared with Suryansh)
 
+### Sprint 4
+* [US 02.05.03] As an organizer I want to draw a replacement from the waiting pool
+* [US 02.06.03] As an organizer I want to see the final enrolled entrants list
+* [US 02.06.05] As an organizer I want to export the enrolled entrants list as CSV
+* [US 02.07.01] As an organizer I want to send notification to waiting list entrants
+* [US 02.07.02] As an organizer I want to send notification to selected entrants
+* [US 01.01.04] As an entrant I want to filter events by interests/availability
+* [US 01.02.03] As an entrant I want to view my event history
+* [US 01.04.03] As an entrant I want to opt out of notifications
+* [US 01.05.01] As an entrant I want a replacement draw when a selected user declines
+* [US 02.05.01] As an organizer I want to notify chosen entrants
+
+#### Wild Cards
+* Calendar view
+* Carousel on the main screen to view events
+* Accessibility mode
+* Confirmation ticket
+
 ---
 
 ## Suryansh (Suryansh55)
@@ -82,16 +100,3 @@
 * #29 [US 02.05.02] As an organizer I want to set the system to sample a specified number of attendees to register for the event
 * #14 [US 01.05.03] As an entrant I want to be able to decline an invitation when chosen to participate in an event
 * #13 [US 01.05.02] As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event
-
----
-
-## Yang (yhu27)
-
-### Sprint 1
-* No issues assigned.
-
-### Sprint 2
-* No issues assigned.
-
-### Sprint 3
-* No issues assigned.
