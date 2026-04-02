@@ -38,6 +38,8 @@
 * [US 01.04.03] As an entrant I want to opt out of notifications
 * [US 01.05.01] As an entrant I want a replacement draw when a selected user declines
 * [US 02.05.01] As an organizer I want to notify chosen entrants
+* US 03.06.01 — admin browse all event poster images
+* US 03.03.01 — admin remove event poster images
 
 #### Wild Cards
 * Calendar view
@@ -112,3 +114,12 @@
 * #29 [US 02.05.02] As an organizer I want to set the system to sample a specified number of attendees to register for the event
 * #14 [US 01.05.03] As an entrant I want to be able to decline an invitation when chosen to participate in an event
 * #13 [US 01.05.02] As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event
+
+### Sprint 4
+* US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event.
+* US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event.
+* US 02.08.01 As an organizer, I want to view and delete entrant comments on my event.
+* US 03.10.01 As an administrator, I want to remove event comments that violate app policy.
+* US 01.01.05 As an entrant, I want to search for events by keyword to find events based on my interests.
+* US 01.01.06 As an entrant, I want to use keyword search with filtering to narrow my event search.
+
