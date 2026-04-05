@@ -34,9 +34,6 @@ Welcome to the official documentation hub for **Watchdogs-Vigilantes**. Use the 
 ### 📌 Part 4
 * *Deliverables coming soon...*
 
-### 📌 Part 5
-* *Deliverables coming soon...*
-
 ---
 
 ## 🗓️ Administration
