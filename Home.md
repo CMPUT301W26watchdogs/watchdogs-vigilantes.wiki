@@ -9,12 +9,9 @@ Welcome to the official documentation hub for **Watchdogs-Vigilantes**. Use the 
 | Team Member | GitHub Handle |
 | :--- | :--- |
 | **Chris Wang** | @oldnews1 |
-| **Mashuk Nabi** | @Mashuki |
 | **Ved Vyas** | @vedvikas-rgb |
 | **Suryansh Ankur** | @suryansh55 |
 | **Thomas Gibson** | @IamPatch01 |
-| **Yang Hu** | @yhu27 |
-
 ---
 
 ## 📁 Project Deliverables
