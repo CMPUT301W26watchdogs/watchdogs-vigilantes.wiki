@@ -1,30 +1,44 @@
-**Welcome to the watchdogs-vigilantes wiki!**
+# Welcome to the Watchdogs-Vigilantes Wiki
+
+Welcome to the official documentation hub for **Watchdogs-Vigilantes**. Use the links below to navigate through our project deliverables, team information, and meeting records.
+
 ---
-## Team Members
-- Chris Wang – oldnews1  
-- Mashuk Nabi – Mashuki  
-- Ved Vyas – vedvikas-rgb  
-- Suryansh Ankur – suryansh55  
-- Thomas Gibson – IamPatch01  
-- Yang Hu– yhu27
-## Project Part 2 Deliverables
-> *Ved: CRC Cards* https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Part-2:-CRC-Cards
 
-> *Suryansh: UI Interface Mockup* https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Part-2:-Storyboard
+## 👥 Meet the Team
 
-> *Chris and Thomas: Product Backlog* https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Part-2:-Product-Backlog
+| Team Member | GitHub Handle |
+| :--- | :--- |
+| **Chris Wang** | @oldnews1 |
+| **Mashuk Nabi** | @Mashuki |
+| **Ved Vyas** | @vedvikas-rgb |
+| **Suryansh Ankur** | @suryansh55 |
+| **Thomas Gibson** | @IamPatch01 |
+| **Yang Hu** | @yhu27 |
 
-> *Yang: Storyboard* https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Part-2:-Storyboard
-## Project Part 3 Deliverables
-> *UI MARKUPS - Storyboard:* https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Part-3:-UI-MARKUPS---Storyboard
+---
 
-> *UML Class Diagram:* https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/PART-3:-UML-CLASS-DIAGRAM
+## 📁 Project Deliverables
 
-> *Sprint Planning Doc:* https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Sprint-Planning-Doc
+### 📌 Part 2
+* **[CRC Cards](https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Part-2:-CRC-Cards)** *(Ved)*
+* **[UI Interface Mockup](https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Part-2:-Storyboard)** *(Suryansh)*
+* **[Product Backlog](https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Part-2:-Product-Backlog)** *(Chris and Thomas)*
+* **[Storyboard](https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Part-2:-Storyboard)** *(Yang)*
 
-> *JavaDocs:* https://cmput301w26watchdogs.github.io/watchdogs-vigilantes/doc/javadocs/
-## Project Part 4 Deliverables
-## Project Part 5 Deliverables
+### 📌 Part 3
+* **[UI Markups - Storyboard](https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Part-3:-UI-MARKUPS---Storyboard)**
+* **[UML Class Diagram](https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/PART-3:-UML-CLASS-DIAGRAM)**
+* **[Sprint Planning Doc](https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Sprint-Planning-Doc)**
+* **[JavaDocs](https://cmput301w26watchdogs.github.io/watchdogs-vigilantes/doc/javadocs/)**
 
+### 📌 Part 4
+* *Deliverables coming soon...*
 
-## [Meeting Minutes](https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Meeting-Minutes)
+### 📌 Part 5
+* *Deliverables coming soon...*
+
+---
+
+## 🗓️ Administration
+
+* **[Meeting Minutes](https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Meeting-Minutes)**
