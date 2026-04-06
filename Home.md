@@ -32,7 +32,7 @@ Welcome to the official documentation hub for **Watchdogs-Vigilantes**. Use the 
 * **[UML Class Diagram](https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/PART-4:-UML-CLASS-DIAGRAM)**
 * **[UI Markups - Storyboard](https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Part-3:-UI-MARKUPS---Storyboard)**
 * **[Sprint Planning Doc](https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Sprint-Planning-Doc)**
-
+* **[JavaDocs](https://cmput301w26watchdogs.github.io/watchdogs-vigilantes/doc/javadocs/)**
 ---
 
 ## 🗓️ Administration
