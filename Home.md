@@ -29,7 +29,9 @@ Welcome to the official documentation hub for **Watchdogs-Vigilantes**. Use the 
 * **[JavaDocs](https://cmput301w26watchdogs.github.io/watchdogs-vigilantes/doc/javadocs/)**
 
 ### 📌 Part 4
-* *Deliverables coming soon...*
+* **[UML Class Diagram](https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/PART-4:-UML-CLASS-DIAGRAM)**
+* **[UI Markups - Storyboard](https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Part-3:-UI-MARKUPS---Storyboard)**
+* **[Sprint Planning Doc](https://github.com/CMPUT301W26watchdogs/watchdogs-vigilantes/wiki/Sprint-Planning-Doc)**
 
 ---
 
